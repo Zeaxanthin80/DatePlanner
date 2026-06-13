@@ -1,15 +1,19 @@
-//
-//  BackgroundHelperView.swift
-//  DatePlanner
-//
-//  Created by user on 6/3/26.
-//
-
 import SwiftUI
+
 
 struct BackgroundHelperView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Image("Background")
+            .resizable()
+            .scaledToFill()
+            .ignoresSafeArea()
+        // A soft gradient to improve text legibility
+        LinearGradient(
+            colors: [Color.black.opacity(0.25), Color.clear],
+            startPoint: .top,
+            endPoint: .center
+        )
+        .ignoresSafeArea()
     }
 }
 

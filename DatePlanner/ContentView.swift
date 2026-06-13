@@ -1,24 +1,24 @@
-//
-//  ContentView.swift
-//  DatePlanner
-//
-//  Created by user on 6/2/26.
-//
-
 import SwiftUI
 
+
 struct ContentView: View {
+    @EnvironmentObject private var eventData: EventData
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+
+            NavigationView {
+                EventList()
+                    
+                Text("Select an Event")
+                    .foregroundStyle(.secondary)
+                    .background(Color.clear)
+            }
+
+
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(EventData())
 }
